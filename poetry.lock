@@ -115,6 +115,17 @@ standard = ["email-validator (>=2.0.0)", "fastapi-cli[standard] (>=0.0.8)", "htt
 standard-no-fastapi-cloud-cli = ["email-validator (>=2.0.0)", "fastapi-cli[standard-no-fastapi-cloud-cli] (>=0.0.8)", "httpx (>=0.23.0)", "jinja2 (>=3.1.5)", "python-multipart (>=0.0.18)", "uvicorn[standard] (>=0.12.0)"]
 
 [[package]]
+name = "getenv"
+version = "0.2.0"
+description = "Environment variable definition with type"
+optional = false
+python-versions = "*"
+groups = ["main"]
+files = [
+    {file = "getenv-0.2.0-py3-none-any.whl", hash = "sha256:8469827f7c8bbf4f2d899655640b0bd1eeac546f526b2fe8b8435d8db0f2ab36"},
+]
+
+[[package]]
 name = "h11"
 version = "0.16.0"
 description = "A pure-Python, bring-your-own-I/O implementation of HTTP/1.1"
@@ -820,4 +831,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12, <4.0"
-content-hash = "f48b5c1d90d48bba9988880be89c620c5bb7698b30e78a34f88bbadcdddf82c7"
+content-hash = "0ad157d72a3f5633a734d759bd3c615a00b62f2edaccfc16150d95ff3ab4f269"
