@@ -1,7 +1,7 @@
 import os
 from uuid import uuid4
 from fastapi import UploadFile, HTTPException, status
-from app.config import settings
+from upload_service.app.core.config import settings
 from pathlib import Path
 from app.services.detect import sniff_mime, pillow_is_image
 
