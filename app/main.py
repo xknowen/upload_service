@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from app.routes import upload
+from upload_service.app.api import upload
 
 app = FastAPI(title='Upload Service')
 
