@@ -7,10 +7,10 @@ class Settings(BaseSettings):
     max_upload_size: int
 
     allowed_extensions: List[str]
-    allowed_mime_type: List[str]
+    allowed_mime_types: List[str]
 
-    require_auth: bool
-    pillow_verify: bool
+    upload_require_auth: bool
+    upload_pillow_verify: bool
 
     cors_allow_origins: List[str]
 
